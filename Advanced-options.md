@@ -1,10 +1,3 @@
-### Specify the Target Directory
-
-If you don't want to download all the songs to the `Music/` folder relative to the
-`spotdl.py` script, you can use the `-f`/`--folder` option.
-E.g. `python3 spotdl.py -s "adele hello" -f "/home/user/Music/"`.
-This works with both relative and absolute paths.
-
 ## Config File
 
 At first run, this tool will generate a `config.yml` in root directory
