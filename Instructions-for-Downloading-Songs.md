@@ -1,5 +1,3 @@
-## Instructions for Downloading Songs
-
 ### Download by Name
 
 For example
