@@ -102,10 +102,3 @@ from the playlist into `<playlist_name>.txt`.
 
 - Run `python3 spotdl.py --list=<playlist_name>.txt` to download all the tracks.
 
-### Specify the Target Directory
-
-If you don't want to download all the songs to the `Music/` folder relative to the
-`spotdl.py` script, you can use the `-f`/`--folder` option.
-E.g. `python3 spotdl.py -s "adele hello" -f "/home/user/Music/"`.
-This works with both relative and absolute paths.
-
