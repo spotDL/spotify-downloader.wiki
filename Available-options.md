@@ -1,4 +1,7 @@
-This is a complete list of all available options with description.
+This page contains a complete list of all available options with description.
+For advanced usage of this tool (config file, custom API keys, etc.) check out
+the [Advanced usage](https://github.com/ritiek/spotify-downloader/wiki/Advanced-options)
+wiki page.
 
 ```
 usage: spotdl.py [-h]
