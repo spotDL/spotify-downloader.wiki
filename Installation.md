@@ -27,7 +27,7 @@ macOS:
 $ brew install ffmpeg --with-libmp3lame --with-libass --with-opus --with-fdk-aac
 ```
 
-If it does not install correctly, you may have to build it from source.
+If FFmpeg does not install correctly, you may have to build it from source.
 For more info see https://trac.ffmpeg.org/wiki/CompilationGuide.
 
 ## Windows
