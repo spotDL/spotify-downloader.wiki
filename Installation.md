@@ -1,4 +1,4 @@
-### Debian-like GNU/Linux & macOS
+## Debian-like GNU/Linux & macOS
 
 ```
 $ cd
@@ -30,7 +30,7 @@ $ brew install ffmpeg --with-libmp3lame --with-libass --with-opus --with-fdk-aac
 If it does not install correctly, you may have to build it from source.
 For more info see https://trac.ffmpeg.org/wiki/CompilationGuide.
 
-### Windows
+## Windows
 
 Assuming you have Python 3
 ([preferably v3.6 or above to stay away from Unicode errors](https://stackoverflow.com/questions/30539882/whats-the-deal-with-python-3-4-unicode-different-languages-and-windows)) already installed and in PATH.
