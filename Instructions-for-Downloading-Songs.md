@@ -38,11 +38,8 @@ Let's suppose, we have the Spotify link for only `Fade by Alan Walker` and
 
 No problem!
 
-- Just make a `list.txt` in the same folder as the script and add all the
-songs you want to download, in our case it is
-
-(if you are on Windows, just edit `list.txt` -
-i.e `C:\Python36\spotify-downloader-master\list.txt`)
+- Just make a `list.txt` anywhere on your drive and add all the songs you want to
+download, in our case it is
 
 ```
 https://open.spotify.com/track/2lfPecqFbH8X4lHSpTxt8l
@@ -50,7 +47,7 @@ elektromania sky high
 https://open.spotify.com/track/0fbspWuEdaaT9vfmbAZr1C
 ```
 
-- Now pass `--list=list.txt` to the script, i.e `python3 spotdl.py --list=list.txt`
+- Now pass `--list=/path/to/list.txt` to the script, i.e `python3 spotdl.py --list=/path/to/list.txt`
 and it will start downloading songs mentioned in `list.txt`.
 
 - You can stop downloading songs by hitting `ctrl+c`, the script will automatically
