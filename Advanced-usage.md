@@ -1,4 +1,4 @@
-## Config File
+## Config file
 
 At first run, this tool will generate a `config.yml` in root directory
 of the code base with default options. You can then modify `config.yml`
@@ -9,7 +9,27 @@ Also note that config options are overridden by command-line arguments.
 If you want to use custom `.yml` configuration instead of the default one, you can use `-c`/`--config` option.
 E.g. `python3 spotdl.py -s "adele hello" -c "/home/user/customConfig.yml"`
 
-## Set YouTube API Key
+## Set custom YouTube search query
+
+If you're not matching with correct tracks on YouTube, you can tweak the search
+query (`search-format`) in `config.yml` according to your needs. Currently the
+default search query is set to `'{artist} - {track_name} lyrics'`. You can specify
+other special tag attributes in curly braces too. The following tag attributes are
+supported
+```
+['track_name', 'artist', 'album', 'album_artist',
+'genre', 'disc_number', 'duration', 'year',
+'original_date', 'track_number', 'total_tracks',
+'isrc']
+```
+
+## Set custom filenames
+
+You can also set custom filenames for downloaded tracks in `config.yml` under
+`file-format` key. By default, downloaded tracks are renamed to `'{artist} - {track_name}'`.
+This option supports same tag attributes as in setting custom search queries.
+
+## Set YouTube API key
 
 By default this tool will scrape YouTube to fetch for matching video tracks.
 However, you can optionally use YouTube API for faster response time.
