@@ -6,8 +6,7 @@ to override any default options.
 
 Also note that config options are overridden by command-line arguments.
 
-If you want to use custom `.yml` configuration instead of the default one, you can use `-c`/`--config` option.
-E.g. `python3 spotdl.py -s "adele hello" -c "/home/user/customConfig.yml"`
+If you want to use custom `.yml` configuration instead of the default one, you can use `-c`/`--config` option, e.g. `python3 spotdl.py -s "adele hello" -c "/home/user/customConfig.yml"`
 
 ## Set custom YouTube search query
 
@@ -15,13 +14,20 @@ If you're not matching with correct tracks on YouTube, you can tweak the search
 query (`search-format`) in `config.yml` according to your needs. Currently the
 default search query is set to `'{artist} - {track_name} lyrics'`. You can specify
 other special tag attributes in curly braces too. The following tag attributes are
-supported
-```
-['track_name', 'artist', 'album', 'album_artist',
-'genre', 'disc_number', 'duration', 'year',
-'original_date', 'track_number', 'total_tracks',
-'isrc']
-```
+supported:
+
+* `track_name`
+* `artist`
+* `album`
+* `album_artist`
+* `genre`
+* `disc_number`
+* `duration`
+* `year`
+* `original_date`
+* `track_number`
+* `total_tracks`
+* `isrc`
 
 ## Set custom filenames
 
