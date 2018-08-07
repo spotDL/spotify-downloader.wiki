@@ -99,3 +99,10 @@ from the playlist into `<playlist_name>.txt`.
 
 - Run `python3 spotdl.py --list=<playlist_name>.txt` to download all the tracks.
 
+### Download by YouTube Link
+
+- You can copy the YouTube URL of a song and pass it in `-s` option.
+
+For example
+
+- Run `python3 spotdl.py -s https://www.youtube.com/watch?v=lc4Tt-CU-i0`, it should download 2SCOOPS by Donuts.
