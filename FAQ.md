@@ -9,3 +9,7 @@ another directory.
 $ python3 spotdl.py -s "ncs - spectre" -f "/home/user/Happy-Music/"
 ```
 This works with both relative and absolute paths.
+
+#### Where is my `config.yml`?
+
+Check this out [Advanced-usage#config-file](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage#config-file).
