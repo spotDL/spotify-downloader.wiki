@@ -1,8 +1,10 @@
 ## Config file
 
-At first run, this tool will generate a `config.yml` in root directory
-of the code base with default options. You can then modify `config.yml`
+At first run, this tool will generate a `config.yml` and mention the location
+where it gets placed to. You can then modify this `config.yml`
 to override any default options.
+
+This `config.yml` will ideally be written to `~/config/spotdl/config.yml` in Linux while for Windows it will be `C:\Users\<user>\AppData\Local\spotdl\config.yml`.
 
 Also note that config options are overridden by command-line arguments.
 
