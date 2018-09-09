@@ -6,9 +6,9 @@ wiki page.
 ```
 usage: spotdl [-h]
               (-s SONG | -l LIST | -p PLAYLIST | -b ALBUM | -u USERNAME | -V)
-              [-m] [-nm] [-a] [-f FOLDER] [--overwrite {force,prompt,skip}]
+              [-m] [-nm] [-a] [-f FOLDER] [--overwrite {force,skip,prompt}]
               [-i {.webm,.m4a}] [-o OUTPUT_EXT] [-ff FILE_FORMAT]
-              [-sf SEARCH_FORMAT] [-dm] [-d] [-mo] [-ns]
+              [--trim-silence] [-sf SEARCH_FORMAT] [-dm] [-d] [-mo] [-ns]
               [-ll {INFO,WARNING,ERROR,DEBUG}] [-c CONFIG]
 
 Download and convert tracks from Spotify, Youtube etc.
@@ -34,8 +34,8 @@ optional arguments:
                         ffmpeg) (default: False)
   -f FOLDER, --folder FOLDER
                         path to folder where downloaded tracks will be stored
-                        in (default: Music)
-  --overwrite {force,prompt,skip}
+                        in (default: /home/ritiek/Music)
+  --overwrite {force,skip,prompt}
                         change the overwrite policy (default: prompt)
   -i {.webm,.m4a}, --input-ext {.webm,.m4a}
                         preferred input format .m4a or .webm (Opus) (default:
@@ -49,7 +49,9 @@ optional arguments:
                         ['track_name', 'artist', 'album', 'album_artist',
                         'genre', 'disc_number', 'duration', 'year',
                         'original_date', 'track_number', 'total_tracks',
-                        'isrc'] (default: {artist} - {track_name})
+                        'isrc'] (default: {artist} - {track_name} ({album}))
+  --trim-silence        remove silence from the start of the audio (default:
+                        False)
   -sf SEARCH_FORMAT, --search-format SEARCH_FORMAT
                         search format to search for on YouTube, each tag is
                         surrounded by curly braces. Possible formats:
@@ -65,11 +67,10 @@ optional arguments:
   -mo, --music-videos-only
                         search only for music videos on Youtube (works only
                         when YouTube API key is set (default: False)
-  -ns, --no-spaces      replace spaces with underscores in file names
+  -ns, --no-spaces      replace spaces with undersspotdls in file names
                         (default: False)
   -ll {INFO,WARNING,ERROR,DEBUG}, --log-level {INFO,WARNING,ERROR,DEBUG}
                         set log verbosity (default: INFO)
   -c CONFIG, --config CONFIG
-                        path to config.yml file (otherwise load it from same
-                        directory as spotdl.py) (default: None)
+                        path to custom config.yml file (default: None)
 ```
