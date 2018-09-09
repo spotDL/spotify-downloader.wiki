@@ -1,5 +1,6 @@
 ## Debian-like GNU/Linux & macOS
 
+spotify-downloader v1.0.0 is now available on PyPi! You can install it using pip.
 ```
 $ pip install -U spotdl
 ```
@@ -32,7 +33,7 @@ For more info see https://trac.ffmpeg.org/wiki/CompilationGuide.
 Assuming you have Python 3
 ([preferably v3.6 or above to stay away from Unicode errors](https://stackoverflow.com/questions/30539882/whats-the-deal-with-python-3-4-unicode-different-languages-and-windows)) already installed and in PATH.
 
-Open `cmd` and type `pip install -U spotdl` to install dependencies.
+Open `cmd` and type `pip install -U spotdl` to install spotify-downloader.
 The same note about `pip` as for Debian, Ubuntu, Linux & Mac applies.
 
 ## Docker Image
