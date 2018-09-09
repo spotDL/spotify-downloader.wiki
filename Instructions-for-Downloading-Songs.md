@@ -50,9 +50,10 @@ https://open.spotify.com/track/0fbspWuEdaaT9vfmbAZr1C
 - Now pass `--list=/path/to/list.txt` to the script, i.e `spotdl --list=/path/to/list.txt`
 and it will start downloading songs mentioned in `list.txt`.
 
-- You can stop downloading songs by hitting `ctrl+c`, the script will automatically
-resume from the song where you stopped it the next time you want to download
-the songs present in `list.txt`.
+- The script will remove the track from the list file once it gets downloaded with metadata applied,
+and then continue to the next track. So in case if you accidentally interrupt the download, you
+can always re-launch the same command back and the script will continue downloading the tracks from
+where it left off. 
 
 - Songs that are already downloaded will prompt you to overwrite or skip. This behavior can be changed by
 passing `--overwrite {prompt,skip,force}`.
