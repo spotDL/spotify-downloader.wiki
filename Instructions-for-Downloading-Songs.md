@@ -3,7 +3,7 @@
 For example
 
 - We want to download Fade by Alan Walker,
-simply run `python3 spotdl.py --song "alan walker fade"`.
+simply run `spotdl --song "alan walker fade"`.
 
 - The script will automatically look for the best matching song and
 download it in the folder `Music/` placed in the root directory of the code base.
@@ -20,7 +20,7 @@ Spotify Link this time that looks like  `https://open.spotify.com/track/2lfPecqF
 you can copy it from your Spotify desktop or mobile app by right clicking
 or long tap on the song and copy HTTP link.
 
-- Run `python3 spotdl.py --song https://open.spotify.com/track/2lfPecqFbH8X4lHSpTxt8l`,
+- Run `spotdl --song https://open.spotify.com/track/2lfPecqFbH8X4lHSpTxt8l`,
 it should download Fade by Alan Walker.
 
 - Just like before, it will again convert the song to an mp3 but since we used
@@ -47,7 +47,7 @@ elektromania sky high
 https://open.spotify.com/track/0fbspWuEdaaT9vfmbAZr1C
 ```
 
-- Now pass `--list=/path/to/list.txt` to the script, i.e `python3 spotdl.py --list=/path/to/list.txt`
+- Now pass `--list=/path/to/list.txt` to the script, i.e `spotdl --list=/path/to/list.txt`
 and it will start downloading songs mentioned in `list.txt`.
 
 - You can stop downloading songs by hitting `ctrl+c`, the script will automatically
@@ -64,11 +64,11 @@ Note: This method works for public as well as private playlists.
 
 For example
 
-- `python3 spotdl.py --playlist https://open.spotify.com/user/nocopyrightsounds/playlist/7sZbq8QGyMnhKPcLJvCUFD`
+- `spotdl --playlist https://open.spotify.com/user/nocopyrightsounds/playlist/7sZbq8QGyMnhKPcLJvCUFD`
 
 - The script will load all the tracks from the playlist into `<playlist_name>.txt`
 
-- Then you can simply run `python3 spotdl.py --list=<playlist_name>.txt`
+- Then you can simply run `spotdl --list=<playlist_name>.txt`
 to download all the tracks.
 
 ### Download by Album Link
@@ -77,11 +77,11 @@ to download all the tracks.
 
 For example
 
-- `python3 spotdl.py --album https://open.spotify.com/album/499J8bIsEnU7DSrosFDJJg`
+- `spotdl --album https://open.spotify.com/album/499J8bIsEnU7DSrosFDJJg`
 
 - The script will load all the tracks from the album into `<album_name>.txt`
 
-- Then you can simply run `python3 spotdl.py --list=<album_name>.txt`
+- Then you can simply run `spotdl --list=<album_name>.txt`
 to download all the tracks.
 
 ### Download by Username
@@ -91,13 +91,13 @@ to download all the tracks.
 "Share", "Copy to clipboard", paste last numbers or text into command-line:
 `https://open.spotify.com/user/0123456790`)
 
-- Try running `python3 spotdl.py -u <your_username>`, it will (only) show all your
+- Try running `spotdl -u <your_username>`, it will (only) show all your
 public playlists (which excludes collaborative and private playlists).
 
 - Once you select the one you want to download, the script will load all the tracks
 from the playlist into `<playlist_name>.txt`.
 
-- Run `python3 spotdl.py --list=<playlist_name>.txt` to download all the tracks.
+- Run `spotdl --list=<playlist_name>.txt` to download all the tracks.
 
 ### Download by YouTube Link
 
@@ -105,4 +105,4 @@ from the playlist into `<playlist_name>.txt`.
 
 For example
 
-- Run `python3 spotdl.py -s https://www.youtube.com/watch?v=lc4Tt-CU-i0`, it should download 2SCOOPS by Donuts.
+- Run `spotdl -s https://www.youtube.com/watch?v=lc4Tt-CU-i0`, it should download 2SCOOPS by Donuts.
