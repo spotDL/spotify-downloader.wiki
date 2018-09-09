@@ -6,7 +6,7 @@ another directory.
 
 **Example**
 ```
-$ python3 spotdl.py -s "ncs - spectre" -f "/home/user/Happy-Music/"
+$ spotdl -s "ncs - spectre" -f "/home/user/Happy-Music/"
 ```
 This works with both relative and absolute paths.
 
