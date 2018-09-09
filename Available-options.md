@@ -4,12 +4,12 @@ the [Advanced usage](https://github.com/ritiek/spotify-downloader/wiki/Advanced-
 wiki page.
 
 ```
-usage: spotdl.py [-h]
-                 (-s SONG | -l LIST | -p PLAYLIST | -b ALBUM | -u USERNAME | -V)
-                 [-m] [-nm] [-a] [-f FOLDER] [--overwrite {force,prompt,skip}]
-                 [-i {.webm,.m4a}] [-o OUTPUT_EXT] [-ff FILE_FORMAT]
-                 [-sf SEARCH_FORMAT] [-dm] [-d] [-mo] [-ns]
-                 [-ll {INFO,WARNING,ERROR,DEBUG}] [-c CONFIG]
+usage: spotdl [-h]
+              (-s SONG | -l LIST | -p PLAYLIST | -b ALBUM | -u USERNAME | -V)
+              [-m] [-nm] [-a] [-f FOLDER] [--overwrite {force,prompt,skip}]
+              [-i {.webm,.m4a}] [-o OUTPUT_EXT] [-ff FILE_FORMAT]
+              [-sf SEARCH_FORMAT] [-dm] [-d] [-mo] [-ns]
+              [-ll {INFO,WARNING,ERROR,DEBUG}] [-c CONFIG]
 
 Download and convert tracks from Spotify, Youtube etc.
 
