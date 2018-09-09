@@ -8,7 +8,7 @@ This `config.yml` will ideally be written to `~/config/spotdl/config.yml` in Lin
 
 Also note that config options are overridden by command-line arguments.
 
-If you want to use custom `.yml` configuration instead of the default one, you can use `-c`/`--config` option, e.g. `python3 spotdl.py -s "adele hello" -c "/home/user/customConfig.yml"`
+If you want to use custom `.yml` configuration instead of the default one, you can use `-c`/`--config` option, e.g. `spotdl -s "adele hello" -c "/home/user/customConfig.yml"`
 
 ## Set custom YouTube search query
 
