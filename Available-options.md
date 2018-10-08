@@ -6,10 +6,11 @@ wiki page.
 ```
 usage: spotdl [-h]
               (-s SONG | -l LIST | -p PLAYLIST | -b ALBUM | -u USERNAME | -V)
-              [-m] [-nm] [-a] [-f FOLDER] [--overwrite {force,skip,prompt}]
+              [-m] [-nm] [-a] [-f FOLDER] [--overwrite {prompt,force,skip}]
               [-i {.webm,.m4a}] [-o OUTPUT_EXT] [-ff FILE_FORMAT]
               [--trim-silence] [-sf SEARCH_FORMAT] [-dm] [-d] [-mo] [-ns]
-              [-ll {INFO,WARNING,ERROR,DEBUG}] [-c CONFIG]
+              [-ll {INFO,WARNING,ERROR,DEBUG}] [-sk SKIP]
+              [-w WRITE_SUCCESSFUL] [-c CONFIG]
 
 Download and convert tracks from Spotify, Youtube etc.
 
@@ -34,8 +35,8 @@ optional arguments:
                         ffmpeg) (default: False)
   -f FOLDER, --folder FOLDER
                         path to folder where downloaded tracks will be stored
-                        in (default: /home/ritiek/Music)
-  --overwrite {force,skip,prompt}
+                        in (default: /home/linus/Music)
+  --overwrite {prompt,force,skip}
                         change the overwrite policy (default: prompt)
   -i {.webm,.m4a}, --input-ext {.webm,.m4a}
                         preferred input format .m4a or .webm (Opus) (default:
@@ -49,7 +50,7 @@ optional arguments:
                         ['track_name', 'artist', 'album', 'album_artist',
                         'genre', 'disc_number', 'duration', 'year',
                         'original_date', 'track_number', 'total_tracks',
-                        'isrc'] (default: {artist} - {track_name} ({album}))
+                        'isrc'] (default: {artist} - {track_name})
   --trim-silence        remove silence from the start of the audio (default:
                         False)
   -sf SEARCH_FORMAT, --search-format SEARCH_FORMAT
@@ -67,10 +68,15 @@ optional arguments:
   -mo, --music-videos-only
                         search only for music videos on Youtube (works only
                         when YouTube API key is set (default: False)
-  -ns, --no-spaces      replace spaces with undersspotdls in file names
+  -ns, --no-spaces      replace spaces with underscores in file names
                         (default: False)
   -ll {INFO,WARNING,ERROR,DEBUG}, --log-level {INFO,WARNING,ERROR,DEBUG}
                         set log verbosity (default: INFO)
+  -sk SKIP, --skip SKIP
+                        path to file containing tracks to skip (default: None)
+  -w WRITE_SUCCESSFUL, --write-successful WRITE_SUCCESSFUL
+                        path to file to write successful tracks to (default:
+                        None)
   -c CONFIG, --config CONFIG
                         path to custom config.yml file (default: None)
 ```
