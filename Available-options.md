@@ -5,9 +5,9 @@ wiki page.
 
 ```
 usage: spotdl [-h]
-              (-s SONG | -l LIST | -p PLAYLIST | -b ALBUM | -u USERNAME | -V)
-              [-m] [-nm] [-a] [-f FOLDER] [--overwrite {prompt,force,skip}]
-              [-i {.webm,.m4a}] [-o OUTPUT_EXT] [-ff FILE_FORMAT]
+              (-s SONG | -l LIST | -p PLAYLIST | -b ALBUM | -ab ALL_ALBUMS | -u USERNAME | -V)
+              [-m] [-nm] [-a] [-f FOLDER] [--overwrite {force,prompt,skip}]
+              [-i {.m4a,.webm}] [-o OUTPUT_EXT] [-ff FILE_FORMAT]
               [--trim-silence] [-sf SEARCH_FORMAT] [-dm] [-d] [-mo] [-ns]
               [-ll {INFO,WARNING,ERROR,DEBUG}] [-sk SKIP]
               [-w WRITE_SUCCESSFUL] [-c CONFIG]
@@ -24,6 +24,9 @@ optional arguments:
   -b ALBUM, --album ALBUM
                         load tracks from album URL into <album_name>.txt
                         (default: None)
+  -ab ALL_ALBUMS, --all-albums ALL_ALBUMS
+                        load all tracks from artist URL into <artist_name>.txt
+                        (default: None)
   -u USERNAME, --username USERNAME
                         load tracks from user's playlist into
                         <playlist_name>.txt (default: None)
@@ -35,10 +38,10 @@ optional arguments:
                         ffmpeg) (default: False)
   -f FOLDER, --folder FOLDER
                         path to folder where downloaded tracks will be stored
-                        in (default: /home/linus/Music)
-  --overwrite {prompt,force,skip}
+                        in (default: /home/ritiek/Music)
+  --overwrite {force,prompt,skip}
                         change the overwrite policy (default: prompt)
-  -i {.webm,.m4a}, --input-ext {.webm,.m4a}
+  -i {.m4a,.webm}, --input-ext {.m4a,.webm}
                         preferred input format .m4a or .webm (Opus) (default:
                         .m4a)
   -o OUTPUT_EXT, --output-ext OUTPUT_EXT
@@ -78,5 +81,5 @@ optional arguments:
                         path to file to write successful tracks to (default:
                         None)
   -c CONFIG, --config CONFIG
-                        path to custom config.yml file (default: None)
+
 ```
