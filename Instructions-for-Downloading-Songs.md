@@ -98,7 +98,7 @@ from the playlist into `<playlist_name>.txt`.
 
 - Run `spotdl --list=<playlist_name>.txt` to download all the tracks.
 
-#-## Download by Artist Link
+### Download by Artist Link
 
 - You can copy the Spotify URL of the artist and pass it in `--all-albums` option.
 
