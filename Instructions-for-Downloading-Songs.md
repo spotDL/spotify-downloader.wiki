@@ -69,8 +69,7 @@ For example
 
 - The script will load all the tracks from the playlist into `<playlist_name>.txt`
 
-- Then you can simply run `spotdl --list=<playlist_name>.txt`
-to download all the tracks.
+- Run `spotdl --list=<playlist_name>.txt` to download all the tracks.
 
 ### Download by Album Link
 
@@ -82,8 +81,7 @@ For example
 
 - The script will load all the tracks from the album into `<album_name>.txt`
 
-- Then you can simply run `spotdl --list=<album_name>.txt`
-to download all the tracks.
+- Run `spotdl --list=<album_name>.txt` to download all the tracks.
 
 ### Download by Username
 
@@ -99,6 +97,18 @@ public playlists (which excludes collaborative and private playlists).
 from the playlist into `<playlist_name>.txt`.
 
 - Run `spotdl --list=<playlist_name>.txt` to download all the tracks.
+
+#-## Download by Artist Link
+
+- You can copy the Spotify URL of the artist and pass it in `--all-albums` option.
+
+For example
+
+- `spotdl --all-albums https://open.spotify.com/artist/1feoGrmmD8QmNqtK2Gdwy8`
+
+- The script will load all the tracks from artist's available albums into `<artist_name>.txt`
+
+- Run `spotdl --list=<artist_name>.txt` to download all the tracks.
 
 ### Download by YouTube Link
 
