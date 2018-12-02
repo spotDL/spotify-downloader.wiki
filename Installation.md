@@ -1,6 +1,6 @@
 ## Debian-like GNU/Linux & macOS
 
-spotify-downloader is on PyPi! You can install it using pip.
+spotify-downloader is on PyPI! You can install it using pip.
 ```
 $ pip install -U spotdl
 ```
