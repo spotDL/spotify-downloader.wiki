@@ -1,1 +1,7 @@
-hello blablabla
+- [Home](https://github.com/ritiek/spotify-downloader/wiki)
+- [Installation](https://github.com/ritiek/spotify-downloader/wiki/Installation)
+- [Instructions for Downloading Songs](https://github.com/ritiek/spotify-downloader/wiki/Instructions-for-Downloading-Songs)
+- [Available Options](https://github.com/ritiek/spotify-downloader/wiki/Available-options)
+- [FAQ](https://github.com/ritiek/spotify-downloader/wiki/FAQ)
+- [Advanced Usage](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage)
+- [Exit Codes](https://github.com/ritiek/spotify-downloader/wiki/Exit-Codes)
