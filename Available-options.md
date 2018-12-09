@@ -5,10 +5,11 @@ wiki page.
 
 ```
 usage: spotdl [-h]
-              (-s SONG | -l LIST | -p PLAYLIST | -b ALBUM | -ab ALL_ALBUMS | -u USERNAME | -V)
-              [-m] [-nm] [-a] [-f FOLDER] [--overwrite {force,prompt,skip}]
-              [-i {.m4a,.webm}] [-o OUTPUT_EXT] [-ff FILE_FORMAT]
-              [--trim-silence] [-sf SEARCH_FORMAT] [-dm] [-d] [-mo] [-ns]
+              (-s SONG [SONG ...] | -l LIST | -p PLAYLIST | -b ALBUM | -ab ALL_ALBUMS | -u USERNAME | -V)
+              [--write-m3u] [-m] [-nm] [-a] [-f FOLDER]
+              [--overwrite {prompt,skip,force}] [-i {.webm,.m4a}]
+              [-o OUTPUT_EXT] [-ff FILE_FORMAT] [--trim-silence]
+              [-sf SEARCH_FORMAT] [-dm] [-d] [-mo] [-ns]
               [-ll {INFO,WARNING,ERROR,DEBUG}] [-sk SKIP]
               [-w WRITE_SUCCESSFUL] [-c CONFIG]
 
@@ -16,7 +17,8 @@ Download and convert tracks from Spotify, Youtube etc.
 
 optional arguments:
   -h, --help            show this help message and exit
-  -s SONG, --song SONG  download track by spotify link or name (default: None)
+  -s SONG [SONG ...], --song SONG [SONG ...]
+                        download track by spotify link or name (default: None)
   -l LIST, --list LIST  download tracks from a file (default: None)
   -p PLAYLIST, --playlist PLAYLIST
                         load tracks from playlist URL into <playlist_name>.txt
@@ -31,6 +33,8 @@ optional arguments:
                         load tracks from user's playlist into
                         <playlist_name>.txt (default: None)
   -V, --version         show version and exit (default: False)
+  --write-m3u           generate an .m3u playlist file with youtube links
+                        given a text file containing tracks (default: False)
   -m, --manual          choose the track to download manually from a list of
                         matching tracks (default: False)
   -nm, --no-metadata    do not embed metadata in tracks (default: False)
@@ -39,9 +43,9 @@ optional arguments:
   -f FOLDER, --folder FOLDER
                         path to folder where downloaded tracks will be stored
                         in (default: /home/ritiek/Music)
-  --overwrite {force,prompt,skip}
+  --overwrite {prompt,skip,force}
                         change the overwrite policy (default: prompt)
-  -i {.m4a,.webm}, --input-ext {.m4a,.webm}
+  -i {.webm,.m4a}, --input-ext {.webm,.m4a}
                         preferred input format .m4a or .webm (Opus) (default:
                         .m4a)
   -o OUTPUT_EXT, --output-ext OUTPUT_EXT
@@ -81,5 +85,5 @@ optional arguments:
                         path to file to write successful tracks to (default:
                         None)
   -c CONFIG, --config CONFIG
-
+                        path to custom config.yml file (default: None)
 ```
