@@ -2,14 +2,21 @@
 
 For example
 
-- We want to download Fade by Alan Walker,
-simply run `spotdl --song "alan walker fade"`.
+- We want to download Fade by Alan Walker, run the command:
+```
+$ spotdl --song "alan walker fade"
+```
 
 - The script will automatically look for the best matching song and
 download it in the folder `Music/` placed in the root directory of the code base.
 
 - It will now convert the song to an mp3 and try to fix meta-tags
 and album-art by looking up on Spotify.
+
+- The `--song` parameter can also accept multiple tracks like so:
+```
+$ spotdl --song "alan walker fade" "tobu candyland"
+```
 
 ### Download by Spotify Link (Recommended)
 
@@ -20,8 +27,11 @@ Spotify Link this time that looks like  `https://open.spotify.com/track/2lfPecqF
 you can copy it from your Spotify desktop or mobile app by right clicking
 or long tap on the song and copy HTTP link.
 
-- Run `spotdl --song https://open.spotify.com/track/2lfPecqFbH8X4lHSpTxt8l`,
-it should download Fade by Alan Walker.
+- Run:
+```
+$ spotdl --song https://open.spotify.com/track/2lfPecqFbH8X4lHSpTxt8l
+```
+It should download Fade by Alan Walker.
 
 - Just like before, it will again convert the song to an mp3 but since we used
 a Spotify HTTP link, the script is guaranteed to fetch the correct meta-tags and album-art.
@@ -36,8 +46,6 @@ and `Fire by Elektromania` just using a single command.
 Let's suppose, we have the Spotify link for only `Fade by Alan Walker` and
 `Fire by Elektromania`.
 
-No problem!
-
 - Just make a `list.txt` anywhere on your drive and add all the songs you want to
 download, in our case it is
 
@@ -47,7 +55,10 @@ elektromania sky high
 https://open.spotify.com/track/0fbspWuEdaaT9vfmbAZr1C
 ```
 
-- Now pass `--list=/path/to/list.txt` to the script, i.e `spotdl --list=/path/to/list.txt`
+- Now pass `--list=/path/to/list.txt` to the script, i.e:
+```
+$ spotdl --list=/path/to/list.txt
+```
 and it will start downloading songs mentioned in `list.txt`.
 
 - The script will remove the track from the list file once it gets downloaded with metadata applied,
@@ -63,25 +74,33 @@ passing `--overwrite {prompt,skip,force}`.
 - You can copy the Spotify URL of the playlist and pass it in `--playlist` option.
 Note: This method works for public as well as private playlists.
 
-For example
-
-- `spotdl --playlist https://open.spotify.com/user/nocopyrightsounds/playlist/7sZbq8QGyMnhKPcLJvCUFD`
+For example:
+```
+$ spotdl --playlist https://open.spotify.com/user/nocopyrightsounds/playlist/7sZbq8QGyMnhKPcLJvCUFD
+```
 
 - The script will load all the tracks from the playlist into `<playlist_name>.txt`
 
-- Run `spotdl --list=<playlist_name>.txt` to download all the tracks.
+- Run:
+```spotdl --list=<playlist_name>.txt```
+to download all the tracks.
 
 ### Download by Album Link
 
 - You can copy the Spotify URL of the album and pass it in `--album` option.
 
 For example
-
-- `spotdl --album https://open.spotify.com/album/499J8bIsEnU7DSrosFDJJg`
+```
+$ spotdl --album https://open.spotify.com/album/499J8bIsEnU7DSrosFDJJg
+```
 
 - The script will load all the tracks from the album into `<album_name>.txt`
 
-- Run `spotdl --list=<album_name>.txt` to download all the tracks.
+- Run:
+```
+$ spotdl --list=<album_name>.txt
+```
+to download all the tracks.
 
 ### Download by Username
 
@@ -90,25 +109,38 @@ For example
 "Share", "Copy to clipboard", paste last numbers or text into command-line:
 `https://open.spotify.com/user/0123456790`)
 
-- Try running `spotdl -u <your_username>`, it will (only) show all your
+- Try running
+```
+$ spotdl -u <your_username>
+```
+It will (only) show all your
 public playlists (which excludes collaborative and private playlists).
 
 - Once you select the one you want to download, the script will load all the tracks
 from the playlist into `<playlist_name>.txt`.
 
-- Run `spotdl --list=<playlist_name>.txt` to download all the tracks.
+- Run:
+```
+$ spotdl --list=<playlist_name>.txt
+```
+to download all the tracks.
 
 ### Download by Artist Link
 
 - You can copy the Spotify URL of the artist and pass it in `--all-albums` option.
 
 For example
-
-- `spotdl --all-albums https://open.spotify.com/artist/1feoGrmmD8QmNqtK2Gdwy8`
+```
+$ spotdl --all-albums https://open.spotify.com/artist/1feoGrmmD8QmNqtK2Gdwy8
+```
 
 - The script will load all the tracks from artist's available albums into `<artist_name>.txt`
 
-- Run `spotdl --list=<artist_name>.txt` to download all the tracks.
+- Run:
+```
+$ spotdl --list=<artist_name>.txt
+```
+to download all the tracks.
 
 ### Download by YouTube Link
 
@@ -116,4 +148,8 @@ For example
 
 For example
 
-- Run `spotdl -s https://www.youtube.com/watch?v=lc4Tt-CU-i0`, it should download 2SCOOPS by Donuts.
+- Run:
+```
+spotdl -s https://www.youtube.com/watch?v=lc4Tt-CU-i0
+```
+It should download 2SCOOPS by Donuts.
