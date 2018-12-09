@@ -1,4 +1,4 @@
-### Download by Name
+## Download by Name
 
 For example
 
@@ -18,7 +18,7 @@ and album-art by looking up on Spotify.
 $ spotdl --song "alan walker fade" "tobu candyland"
 ```
 
-### Download by Spotify Link (Recommended)
+## Download by Spotify Link (Recommended)
 
 For example
 
@@ -36,7 +36,7 @@ It should download Fade by Alan Walker.
 - Just like before, it will again convert the song to an mp3 but since we used
 a Spotify HTTP link, the script is guaranteed to fetch the correct meta-tags and album-art.
 
-### Download by File
+## Download by File
 
 For example
 
@@ -69,7 +69,7 @@ where it left off.
 - Songs that are already downloaded will prompt you to overwrite or skip. This behavior can be changed by
 passing `--overwrite {prompt,skip,force}`.
 
-### Download by Playlist Link
+## Download by Playlist Link
 
 - You can copy the Spotify URL of the playlist and pass it in `--playlist` option.
 Note: This method works for public as well as private playlists.
@@ -85,7 +85,7 @@ $ spotdl --playlist https://open.spotify.com/user/nocopyrightsounds/playlist/7sZ
 ```spotdl --list=<playlist_name>.txt```
 to download all the tracks.
 
-### Download by Album Link
+## Download by Album Link
 
 - You can copy the Spotify URL of the album and pass it in `--album` option.
 
@@ -102,7 +102,7 @@ $ spotdl --list=<album_name>.txt
 ```
 to download all the tracks.
 
-### Download by Username
+## Download by Username
 
 - You can also load songs using Spotify username if you don't have the playlist URL.
 (Open profile in Spotify, click on the three little dots below name,
@@ -125,7 +125,7 @@ $ spotdl --list=<playlist_name>.txt
 ```
 to download all the tracks.
 
-### Download by Artist Link
+## Download by Artist Link
 
 - You can copy the Spotify URL of the artist and pass it in `--all-albums` option.
 
@@ -142,7 +142,7 @@ $ spotdl --list=<artist_name>.txt
 ```
 to download all the tracks.
 
-### Download by YouTube Link
+## Download by YouTube Link
 
 - You can copy the YouTube URL of a song and pass it in `-s` option.
 
