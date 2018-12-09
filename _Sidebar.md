@@ -17,6 +17,7 @@
 - [FAQ](https://github.com/ritiek/spotify-downloader/wiki/FAQ)
   - [How to specify a custom folder where tracks should be downloaded?](https://github.com/ritiek/spotify-downloader/wiki/FAQ#how-to-specify-a-custom-folder-where-tracks-should-be-downloaded)
   - [Where is my `config.yml`?](https://github.com/ritiek/spotify-downloader/wiki/FAQ#how-to-specify-a-custom-folder-where-tracks-should-be-downloaded)
+  - [How to skip already downloaded tracks by default?](https://github.com/ritiek/spotify-downloader/wiki/FAQ#how-to-skip-already-downloaded-tracks-by-default)
 - [Advanced Usage](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage)
   - [Config file](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage#config-file)
   - [Set custom YouTube search query](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage#set-custom-youtube-search-query)
