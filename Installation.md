@@ -55,6 +55,39 @@ $ docker run --rm -it -v $(pwd):/music ritiek/spotify-downloader -p https://open
 $ docker run --rm -it -v $(pwd):/music ritiek/spotify-downloader -l ncs-releases.txt
 ```
 
-## Vagrant box
+## Vagrant Box
 
-If you have struggle setting this up in a Vagrant box, [@csimpi](https://github.com/csimpi) has posted very detailed instructions [here](https://github.com/ritiek/spotify-downloader/issues/294#issuecomment-400155361).
+[@csimpi](https://github.com/csimpi) has posted very detailed instructions [here](https://github.com/ritiek/spotify-downloader/issues/293#issuecomment-400155222). Quoting them so they don't get lost:
+
+> ## Installing Virtualbox and Vagrant
+> You will need Vagrant from http://vagrantup.com, and virtualbox from https://www.virtualbox.org/.
+>
+> ## Setting up Vagrant virtual machine
+> Make an empty folder, this folder will contain your vagrant machine.
+> Step into the folder and run the following commands:
+> ```
+> vagrant init ubuntu/trusty64
+> vagrant up
+> ```
+> Log in to the installed linux instance **(password: vagrant)**
+> ```
+> vagrant ssh
+> ```
+> Run the following commands:
+> ```
+> sudo apt-get update
+> sudo apt-get -y upgrade
+> sudo apt-get install -y python3-pip
+> sudo apt-get install build-essential libssl-dev libffi-dev python-dev
+> sudo apt-get install git
+>
+> cd ~
+> git clone https://github.com/ritiek/spotify-downloader
+> cd spotify-downloader
+> pip3 install -U -r requirements.txt
+> sudo apt-get install ffmpeg
+> ```
+>
+> You will get a ready-to-use environment and installed version of the awesome `ritiek/spotify-downloader` library.
+>
+> You can link your inside download folder to your physical hard drive, so you will be able to get your downloaded files directly from your main operation system, don't need to be logged in to the Vagrant virtual machine, your downloaded files will be there on your computer, and the library won't make any footprint in your system. That's cool, isn't it?
