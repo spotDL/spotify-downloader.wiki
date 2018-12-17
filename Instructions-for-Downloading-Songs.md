@@ -144,7 +144,7 @@ to download all the tracks.
 
 ## Download by YouTube Link
 
-- You can copy the YouTube URL of a song and pass it in `-s` option.
+- You can copy the YouTube URL or ID of a video and pass it in `-s` option.
 
 For example
 
@@ -152,4 +152,8 @@ For example
 ```
 spotdl -s https://www.youtube.com/watch?v=lc4Tt-CU-i0
 ```
-It should download 2SCOOPS by Donuts.
+or just pass the video ID:
+```
+spotdl -s lc4Tt-CU-i0
+```
+It should download 2SCOOPS by Donuts in both the above commands.
