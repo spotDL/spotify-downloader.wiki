@@ -23,4 +23,5 @@
   - [Set custom YouTube search query](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage#set-custom-youtube-search-query)
   - [Set custom filenames](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage#set-custom-filenames)
   - [Set YouTube API key](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage#set-youtube-api-key)
+  - [Maintaining a skip tracks file](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage#maintaining-a-skip-tracks-file)
 - [Exit Codes](https://github.com/ritiek/spotify-downloader/wiki/Exit-Codes)
