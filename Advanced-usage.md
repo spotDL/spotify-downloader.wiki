@@ -43,3 +43,20 @@ By default this tool will scrape YouTube to fetch for matching video tracks.
 However, you can optionally use YouTube API for faster response time.
 To do this, [generate your API key](https://developers.google.com/youtube/registering_an_application)
 and then set it in your `config.yml`.
+
+## Maintaining a skip tracks file
+
+You can keep a skip file to prevent the tracks present in skip from being downloaded again.
+This is faster than having the tool automatically check (which may sometimes also result in poor detection)
+whether a previous track with same filename has been already downloaded.
+
+This skip file can be then passed to `--skip` parameter when downloading using `--list` parameter
+which will skip all the tracks mentioned in the skip file.
+
+This maybe be useful with `--write-successful` parameter which writes the successfully
+downloaded tracks to the filename passed. 
+
+`--skip` and `--write-successful` parameters may also point to the same file.
+
+For more info; see the relevant issue
+[#296](https://github.com/ritiek/spotify-downloader/issues/296) and PR [#386](https://github.com/ritiek/spotify-downloader/pull/386).
