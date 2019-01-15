@@ -66,8 +66,8 @@ and then continue to the next track. So in case if you accidentally interrupt th
 can always re-launch the same command back and the script will continue downloading the tracks from
 where it left off. 
 
-- Songs that are already downloaded will prompt you to overwrite or skip. This behavior can be changed by
-passing `--overwrite {prompt,skip,force}`.
+**NOTE: Songs that are already downloaded will prompt you to overwrite or skip. This behaviour can be changed by
+passing `--overwrite {prompt,skip,force}`.**
 
 ## Download by Playlist Link
 
@@ -83,7 +83,7 @@ $ spotdl --playlist https://open.spotify.com/user/nocopyrightsounds/playlist/7sZ
 
 - Run:
 ```spotdl --list=<playlist_name>.txt```
-to download all the tracks.
+to download all the tracks (see [#download-by-file](#download-by-file) for more info).
 
 ## Download by Album Link
 
@@ -100,7 +100,7 @@ $ spotdl --album https://open.spotify.com/album/499J8bIsEnU7DSrosFDJJg
 ```
 $ spotdl --list=<album_name>.txt
 ```
-to download all the tracks.
+to download all the tracks (see [#download-by-file](#download-by-file) for more info).
 
 ## Download by Username
 
@@ -123,7 +123,7 @@ from the playlist into `<playlist_name>.txt`.
 ```
 $ spotdl --list=<playlist_name>.txt
 ```
-to download all the tracks.
+to download all the tracks (see [#download-by-file](#download-by-file) for more info).
 
 ## Download by Artist Link
 
@@ -140,7 +140,7 @@ $ spotdl --all-albums https://open.spotify.com/artist/1feoGrmmD8QmNqtK2Gdwy8
 ```
 $ spotdl --list=<artist_name>.txt
 ```
-to download all the tracks.
+to download all the tracks (see [#download-by-file](#download-by-file) for more info).
 
 ## Download by YouTube Link
 
