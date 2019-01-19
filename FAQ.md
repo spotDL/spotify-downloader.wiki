@@ -27,3 +27,21 @@ $ spotdl -l=/home/user/my_fav_tracks.txt --overwrite skip
 ```
 This will automatically skip downloaded tracks which are already present in the
 download directory.
+
+## I get this `youtube-dl` error all of a sudden?
+
+Also see [#484](https://github.com/ritiek/spotify-downloader/issues/484),
+[#466](https://github.com/ritiek/spotify-downloader/issues/466),
+[#433](https://github.com/ritiek/spotify-downloader/issues/433),
+[#399](https://github.com/ritiek/spotify-downloader/issues/399),
+[#388](https://github.com/ritiek/spotify-downloader/issues/388),
+[#385](https://github.com/ritiek/spotify-downloader/issues/385),
+[#341](https://github.com/ritiek/spotify-downloader/issues/341).
+
+Usually youtube-dl devs have already published a fix on PyPI by the time you realize this error.
+You can update your `youtube-dl` installation with:
+```
+$ pip3 install youtube-dl -U
+```
+In case this still doesn't fix it for you and the above linked issues are not of any help either,
+feel free to open a new issue. It would be a good idea to bring this problem to light in the community.
