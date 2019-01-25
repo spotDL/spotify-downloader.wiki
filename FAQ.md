@@ -30,8 +30,8 @@ download directory.
 
 ## I get this `youtube-dl` error all of a sudden?
 
-Also see [#484](https://github.com/ritiek/spotify-downloader/issues/488),
-[#466](https://github.com/ritiek/spotify-downloader/issues/484),
+Also see [#488](https://github.com/ritiek/spotify-downloader/issues/488),
+[#484](https://github.com/ritiek/spotify-downloader/issues/484),
 [#466](https://github.com/ritiek/spotify-downloader/issues/466),
 [#433](https://github.com/ritiek/spotify-downloader/issues/433),
 [#399](https://github.com/ritiek/spotify-downloader/issues/399),
