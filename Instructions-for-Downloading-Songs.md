@@ -150,10 +150,10 @@ For example
 
 - Run:
 ```
-spotdl -s https://www.youtube.com/watch?v=lc4Tt-CU-i0
+$ spotdl -s https://www.youtube.com/watch?v=lc4Tt-CU-i0
 ```
 or just pass the video ID:
 ```
-spotdl -s lc4Tt-CU-i0
+$ spotdl -s lc4Tt-CU-i0
 ```
 It should download 2SCOOPS by Donuts in both the above commands.
