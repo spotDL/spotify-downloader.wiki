@@ -5,13 +5,13 @@ wiki page.
 
 ```
 usage: spotdl [-h]
-              (-s SONG [SONG ...] | -l LIST | -p PLAYLIST | -b ALBUM | -ab ALL_ALBUMS | -u USERNAME | -V)
-              [--write-m3u] [-m] [-nm] [-a] [-f FOLDER]
-              [--overwrite {prompt,skip,force}] [-i {.webm,.m4a}]
+              (-s SONG [SONG ...] | -l LIST | -p PLAYLIST | -b ALBUM | -ab ALL_ALBUMS | -u USERNAME)
+              [--write-m3u] [-m] [-nm] [-nf] [-a] [-f FOLDER]
+              [--overwrite {force,skip,prompt}] [-i {.m4a,.webm}]
               [-o OUTPUT_EXT] [-ff FILE_FORMAT] [--trim-silence]
               [-sf SEARCH_FORMAT] [-dm] [-d] [-mo] [-ns]
               [-ll {INFO,WARNING,ERROR,DEBUG}] [-sk SKIP]
-              [-w WRITE_SUCCESSFUL] [-c CONFIG]
+              [-w WRITE_SUCCESSFUL] [-c CONFIG] [-V]
 
 Download and convert tracks from Spotify, Youtube etc.
 
@@ -32,20 +32,22 @@ optional arguments:
   -u USERNAME, --username USERNAME
                         load tracks from user's playlist into
                         <playlist_name>.txt (default: None)
-  -V, --version         show version and exit (default: False)
   --write-m3u           generate an .m3u playlist file with youtube links
                         given a text file containing tracks (default: False)
   -m, --manual          choose the track to download manually from a list of
                         matching tracks (default: False)
   -nm, --no-metadata    do not embed metadata in tracks (default: False)
+  -nf, --no-fallback-metadata
+                        do not use YouTube as fallback for metadata if track
+                        not found on Spotify (default: False)
   -a, --avconv          use avconv for conversion (otherwise defaults to
                         ffmpeg) (default: False)
   -f FOLDER, --folder FOLDER
                         path to folder where downloaded tracks will be stored
                         in (default: /home/ritiek/Music)
-  --overwrite {prompt,skip,force}
+  --overwrite {force,skip,prompt}
                         change the overwrite policy (default: prompt)
-  -i {.webm,.m4a}, --input-ext {.webm,.m4a}
+  -i {.m4a,.webm}, --input-ext {.m4a,.webm}
                         preferred input format .m4a or .webm (Opus) (default:
                         .m4a)
   -o OUTPUT_EXT, --output-ext OUTPUT_EXT
