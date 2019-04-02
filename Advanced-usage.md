@@ -4,7 +4,11 @@ At first run, this tool will generate a `config.yml` and mention the location
 where it gets placed to. You can then modify this `config.yml`
 to override any default options.
 
-This `config.yml` will ideally be written to `~/.config/spotdl/config.yml` in Linux while for Windows it will be `C:\Users\<user>\AppData\Local\spotdl\config.yml`. We use [appdirs](https://github.com/ActiveState/appdirs) to figure out this directory for "user config dir".
+This `config.yml` will ideally be written to:
+
+* For Linux: `~/.config/spotdl/config.yml`
+* For Windows: `C:\Users\<user>\AppData\Local\spotdl\config.yml`. 
+* For macOS: `~/Library/Application Support/spotdl/config.yml`
 
 Also note that config options are overridden by command-line arguments.
 
