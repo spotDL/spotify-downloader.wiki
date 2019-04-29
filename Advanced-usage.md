@@ -64,3 +64,11 @@ downloaded tracks to the filename passed.
 
 For more info; see the relevant issue
 [#296](https://github.com/ritiek/spotify-downloader/issues/296) and PR [#386](https://github.com/ritiek/spotify-downloader/pull/386).
+
+## Use a proxy server
+
+To use a proxy server you can set the `http_proxy` and `https_proxy` environment variables, for example:
+
+```console
+$ env http_proxy=http://127.0.0.1:1080 spotdl ...
+```
