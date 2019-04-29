@@ -72,3 +72,5 @@ To use a proxy server you can set the `http_proxy` and `https_proxy` environment
 ```console
 $ env http_proxy=http://127.0.0.1:1080 spotdl ...
 ```
+
+For a detailed explanation see [#505 (comment)](https://github.com/ritiek/spotify-downloader/issues/505#issuecomment-487456328).
