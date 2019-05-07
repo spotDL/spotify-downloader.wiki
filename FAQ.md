@@ -46,3 +46,21 @@ $ pip3 install youtube-dl -U
 ```
 In case this still doesn't fix it for you and the above linked issues are not of any help either,
 feel free to open a new issue. It would be a good idea to bring this problem to light in the community.
+
+## I get this error: ```ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed```?
+
+If you're on OS X, see https://stackoverflow.com/questions/42098126/mac-osx-python-ssl-sslerror-ssl-certificate-verify-failed-certificate-verify.
+
+If you're still getting the same error, also try running:
+```
+$ pip3 install --upgrade certifi
+```
+
+For related issues, see
+[#125](https://github.com/ritiek/spotify-downloader/issues/125)
+[#143](https://github.com/ritiek/spotify-downloader/issues/143)
+[#214](https://github.com/ritiek/spotify-downloader/issues/214)
+[#245](https://github.com/ritiek/spotify-downloader/issues/245)
+[#443](https://github.com/ritiek/spotify-downloader/issues/443)
+[#480](https://github.com/ritiek/spotify-downloader/issues/480)
+[#515](https://github.com/ritiek/spotify-downloader/issues/515)
