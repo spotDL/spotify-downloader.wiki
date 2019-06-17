@@ -42,7 +42,8 @@ You can also set custom filenames for downloaded tracks in your `config.yml` und
 You can also create sub-directories with this option. Such as setting the `file-format` key to
 `'{artist}/{track_name}'` will create a directory with the artist's name and download the matched
 track to this directory.
-This option supports same tag attributes as in setting custom search queries.
+
+This option supports same tag attributes as in [setting custom YouTube search queries](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage#set-custom-youtube-search-query).
 
 ## Set YouTube API key
 
