@@ -37,8 +37,11 @@ supported:
 
 ## Set custom filenames
 
-You can also set custom filenames for downloaded tracks in `config.yml` under
+You can also set custom filenames for downloaded tracks in your `config.yml` under
 `file-format` key. By default, downloaded tracks are renamed to `'{artist} - {track_name}'`.
+You can also create sub-directories with this option. Such as setting the `file-format` key to
+`'{artist}/{track_name}'` will create a directory with the artist's name and download the matched
+track to this directory.
 This option supports same tag attributes as in setting custom search queries.
 
 ## Set YouTube API key
