@@ -19,7 +19,7 @@ Check out [Advanced-usage#config-file](https://github.com/ritiek/spotify-downloa
 If there exists a track in your download directory with filename same as the
 one being downloaded,the tool will prompt on whether to skip downloaded the
 current track or overwrite the previously downloaded track. You can change this
-behaviour by passing one of `prompt`, `skip, or `force` in the `--overwrite` argument.
+behaviour by passing one of `prompt`, `skip`, or `force` in the `--overwrite` argument.
 
 **Example**
 ```
