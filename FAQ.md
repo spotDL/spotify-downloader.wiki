@@ -56,11 +56,14 @@ If you're still getting the same error, also try running:
 $ pip3 install --upgrade certifi
 ```
 
-For related issues, see
+For related OS X issues, see
 [#125](https://github.com/ritiek/spotify-downloader/issues/125)
 [#143](https://github.com/ritiek/spotify-downloader/issues/143)
 [#214](https://github.com/ritiek/spotify-downloader/issues/214)
 [#245](https://github.com/ritiek/spotify-downloader/issues/245)
 [#443](https://github.com/ritiek/spotify-downloader/issues/443)
 [#480](https://github.com/ritiek/spotify-downloader/issues/480)
-[#515](https://github.com/ritiek/spotify-downloader/issues/515)
+[#515](https://github.com/ritiek/spotify-downloader/issues/515).
+
+If you're on a Linux based distro, check out
+[#480](https://github.com/ritiek/spotify-downloader/issues/480#issuecomment-495092616) for possible solutions.
