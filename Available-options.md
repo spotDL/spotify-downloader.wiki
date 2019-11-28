@@ -7,11 +7,11 @@ wiki page.
 usage: spotdl [-h]
               (-s SONG [SONG ...] | -l LIST | -p PLAYLIST | -b ALBUM | -ab ALL_ALBUMS | -u USERNAME)
               [--write-m3u] [-m] [-nm] [-nf] [-a] [-f FOLDER]
-              [--overwrite {force,skip,prompt}] [-i {.m4a,.webm}]
-              [-o OUTPUT_EXT] [-ff FILE_FORMAT] [--trim-silence]
-              [-sf SEARCH_FORMAT] [-dm] [-d] [-mo] [-ns]
+              [--overwrite {prompt,skip,force}] [-i {.webm,.m4a}]
+              [-o OUTPUT_EXT] [--write-to WRITE_TO] [-ff FILE_FORMAT]
+              [--trim-silence] [-sf SEARCH_FORMAT] [-dm] [-d] [-mo] [-ns]
               [-ll {INFO,WARNING,ERROR,DEBUG}] [-sk SKIP]
-              [-w WRITE_SUCCESSFUL] [-c CONFIG] [-V]
+              [-w WRITE_SUCCESSFUL] [-c CONFIG] [-V] [-k]
 
 Download and convert tracks from Spotify, Youtube etc.
 
@@ -44,15 +44,17 @@ optional arguments:
                         ffmpeg) (default: False)
   -f FOLDER, --folder FOLDER
                         path to folder where downloaded tracks will be stored
-                        in (default: /home/ritiek/Music)
-  --overwrite {force,skip,prompt}
+                        in (default: /home/user/Music)
+  --overwrite {prompt,skip,force}
                         change the overwrite policy (default: prompt)
-  -i {.m4a,.webm}, --input-ext {.m4a,.webm}
+  -i {.webm,.m4a}, --input-ext {.webm,.m4a}
                         preferred input format .m4a or .webm (Opus) (default:
                         .m4a)
   -o OUTPUT_EXT, --output-ext OUTPUT_EXT
                         preferred output format .mp3, .m4a (AAC), .flac, etc.
                         (default: .mp3)
+  --write-to WRITE_TO   write tracks from Spotify playlist, album, etc. to
+                        this file (default: None)
   -ff FILE_FORMAT, --file-format FILE_FORMAT
                         file format to save the downloaded track with, each
                         tag is surrounded by curly braces. Possible formats:
@@ -88,4 +90,6 @@ optional arguments:
                         None)
   -c CONFIG, --config CONFIG
                         path to custom config.yml file (default: None)
+  -V, --version         show program's version number and exit
+  -k, --keep            keep track id as name from track url (default: False)
 ```
