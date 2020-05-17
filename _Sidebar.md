@@ -4,4 +4,3 @@
 - [Available Options](https://github.com/ritiek/spotify-downloader/wiki/Available-options)
 - [FAQ](https://github.com/ritiek/spotify-downloader/wiki/FAQ)
 - [Advanced Usage](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage)
-- [Exit Codes](https://github.com/ritiek/spotify-downloader/wiki/Exit-Codes)
