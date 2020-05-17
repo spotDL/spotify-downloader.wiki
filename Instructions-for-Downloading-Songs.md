@@ -18,7 +18,7 @@ and album-art by looking up on Spotify.
 $ spotdl --song "alan walker fade" "tobu candyland"
 ```
 
-## Download by Spotify Link (Recommended)
+## Download by Spotify Link (Recommended for full-metadata support)
 
 For example
 
