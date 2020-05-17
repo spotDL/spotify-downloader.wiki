@@ -1,17 +1,17 @@
 ## Debian-like GNU/Linux & macOS
 
 spotify-downloader is on PyPI! You can install it using pip.
+However, note that the program only supports Python 3.6+.
 ```
 $ pip install -U spotdl
 ```
 
-**IMPORTANT:** if you have installed both Python 2 and 3, the `pip` command
+**IMPORTANT:** if you have both Python 2 and 3 installed, the `pip` command
 could invoke an installation for Python 2. To see which Python version `pip`
 refers to, try `pip -V`. If it turns out `pip` is your Python 2 pip, try
 `pip3 install -U spotdl` instead.
 
-You'll also need to install FFmpeg for conversion
-(use `--avconv` if you'd like to use that instead):
+You'll also need to install FFmpeg for conversion.
 
 Debian-like GNU/Linux:
 
@@ -30,15 +30,18 @@ For more info see https://trac.ffmpeg.org/wiki/CompilationGuide.
 
 ## Windows
 
-Assuming you have Python 3
-([preferably v3.6 or above to stay away from Unicode errors](https://stackoverflow.com/questions/30539882/whats-the-deal-with-python-3-4-unicode-different-languages-and-windows)) already installed and in PATH.
+Assuming you have Python 3.6 already installed and in PATH.
 
 Open `cmd` and type `pip install -U spotdl` to install spotify-downloader.
 The same note about `pip` as for Debian, Ubuntu, Linux & Mac applies.
 
-You'll also need to download zip file for FFmpeg from https://ffmpeg.zeranoe.com/builds/. Extract it and then place all the .exe files in a directory included in your PATH variable. `C:\Windows\System32\` usually works fine.
+You'll also need to download zip file for FFmpeg from https://ffmpeg.zeranoe.com/builds/.
+Extract it and then place all the .exe files in a directory included in your PATH variable.
+`C:\Windows\System32\` usually works fine.
 
-**NOTE:** In case placing `ffmpeg.exe` in `System32` directory doesn't work, then you need to manually add the FFmpeg directory to PATH. See this on how to do that: https://docs.alfresco.com/4.2/tasks/fot-addpath.html.
+**NOTE:** In case placing `ffmpeg.exe` in `System32` directory doesn't work, then you need to
+manually add the FFmpeg directory to PATH. See this on how to do that:
+https://docs.alfresco.com/4.2/tasks/fot-addpath.html.
 
 ## Docker Image
 [![Docker automated build](https://img.shields.io/docker/automated/jrottenberg/ffmpeg.svg)](https://hub.docker.com/r/ritiek/spotify-downloader)
@@ -61,7 +64,9 @@ $ docker run --rm -it -v $(pwd):/music ritiek/spotify-downloader -l ncs-releases
 
 ## Vagrant Box
 
-[@csimpi](https://github.com/csimpi) has posted very detailed instructions [here](https://github.com/ritiek/spotify-downloader/issues/293#issuecomment-400155222). Quoting them so they don't get lost:
+[@csimpi](https://github.com/csimpi) has posted very detailed instructions
+[here](https://github.com/ritiek/spotify-downloader/issues/293#issuecomment-400155222).
+Quoting them so they don't get lost:
 
 > ## Installing Virtualbox and Vagrant
 > You will need Vagrant from http://vagrantup.com, and virtualbox from https://www.virtualbox.org/.

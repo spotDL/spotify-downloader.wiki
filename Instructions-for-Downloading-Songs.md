@@ -64,7 +64,7 @@ and it will start downloading songs mentioned in `list.txt`.
 - The script will remove the track from the list file once it gets downloaded with metadata applied,
 and then continue to the next track. So in case if you accidentally interrupt the download, you
 can always re-launch the same command back and the script will continue downloading the tracks from
-where it left off. 
+where it left off.
 
 **NOTE: Songs that are already downloaded will prompt you to overwrite or skip. This behaviour can be changed by
 passing `--overwrite {prompt,skip,force}`.**

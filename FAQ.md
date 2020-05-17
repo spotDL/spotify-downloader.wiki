@@ -1,14 +1,20 @@
 ## How to specify a custom folder where tracks should be downloaded?
 
-If you don't want to download all the tracks to your default music folder
-present in your home directory, you can use the `-f` option to specify
-another directory.
+If you don't want to download all the tracks into your current directory,
+you can use the `-f` option to specify another directory.
 
 **Example**
 ```
 $ spotdl -s "ncs - spectre" -f "/home/user/Happy-Music/"
 ```
 This works with both relative and absolute paths.
+
+If you do not specify a file naming scheme, a warning will be produced and the program
+will use the default naming scheme, which means the above command would automatically
+expand to:
+```
+$ spotdl -s "ncs - spectre" -f "/home/user/Happy-Music/{artist} - {track-name}.{output_ext}"
+```
 
 ## Where is my `config.yml`?
 
@@ -27,6 +33,30 @@ $ spotdl -l=/home/user/my_fav_tracks.txt --overwrite skip
 ```
 This will automatically skip downloaded tracks which are already present in the
 download directory.
+
+## From where are the tracks being downloaded from? Is it directly from Spotify?
+
+No. The download happens from YouTube. Spotify is only used as a source of metadata.
+
+**spotify-downloader typically follows the below process to download a Spotify track:**
+
+- Get the artist and track name of the track from Spotify
+
+- Search for this track on YouTube
+
+- Get lyrics for the track from Genius
+
+- Downloads the audiostream from YouTube in an `.opus` or `.webm` format (or as specified in input format)
+  and simuntaneously encodes it to an `.mp3` format (or as specified in output format)
+
+- Finally apply metadata from Spotify to this encoded track
+
+## The download bitrate is very low?
+
+If there were a way to get better audio quality, someone would have already done it.
+Also see [#499](https://github.com/ritiek/spotify-downloader/issues/499),
+[#137](https://github.com/ritiek/spotify-downloader/issues/137),
+[#52](https://github.com/ritiek/spotify-downloader/issues/52).
 
 ## I get this `youtube-dl` error all of a sudden?
 

@@ -1,95 +1,83 @@
 This page contains a complete list of all available options with description.
-For advanced usage of this tool (config file, custom API keys, etc.) check out
-the [Advanced usage](https://github.com/ritiek/spotify-downloader/wiki/Advanced-options)
+For advanced usage of the program check out the
+[Advanced usage](https://github.com/ritiek/spotify-downloader/wiki/Advanced-options)
 wiki page.
 
-```
+```console
 usage: spotdl [-h]
-              (-s SONG [SONG ...] | -l LIST | -p PLAYLIST | -b ALBUM | -ab ALL_ALBUMS | -u USERNAME)
-              [--write-m3u] [-m] [-nm] [-nf] [-a] [-f FOLDER]
-              [--overwrite {prompt,skip,force}] [-i {.webm,.m4a}]
-              [-o OUTPUT_EXT] [--write-to WRITE_TO] [-ff FILE_FORMAT]
-              [--trim-silence] [-sf SEARCH_FORMAT] [-dm] [-d] [-mo] [-ns]
-              [-ll {INFO,WARNING,ERROR,DEBUG}] [-sk SKIP]
-              [-w WRITE_SUCCESSFUL] [-c CONFIG] [-V] [-k]
+              (-s SONG [SONG ...] | -l LIST | -p PLAYLIST | -a ALBUM | -aa ALL_ALBUMS | -u USERNAME)
+              [--write-m3u] [-m] [-nm] [-ne] [--overwrite {prompt,force,skip}]
+              [-q {worst,best}] [-i {m4a,automatic,opus}] [-o {m4a,mp3,flac}]
+              [--write-to WRITE_TO] [-f OUTPUT_FILE] [--trim-silence]
+              [-sf SEARCH_FORMAT] [-d] [-ns] [-sk SKIP_FILE]
+              [-w WRITE_SUCCESSFUL_FILE] [-ll {INFO,WARNING,ERROR,DEBUG}]
+              [-c CONFIG] [--remove-config] [-V]
 
-Download and convert tracks from Spotify, Youtube etc.
+Download and convert tracks from Spotify, Youtube, etc.
 
 optional arguments:
   -h, --help            show this help message and exit
   -s SONG [SONG ...], --song SONG [SONG ...]
-                        download track by spotify link or name (default: None)
-  -l LIST, --list LIST  download tracks from a file (default: None)
+                        download track(s) by spotify link or name (default:
+                        None)
+  -l LIST, --list LIST  download tracks from a file (WARNING: this file will
+                        be modified!) (default: None)
   -p PLAYLIST, --playlist PLAYLIST
                         load tracks from playlist URL into <playlist_name>.txt
+                        or if `--write-to=<path/to/file.txt>` has been passed
                         (default: None)
-  -b ALBUM, --album ALBUM
-                        load tracks from album URL into <album_name>.txt
+  -a ALBUM, --album ALBUM
+                        load tracks from album URL into <album_name>.txt or if
+                        `--write-to=<path/to/file.txt>` has been passed
                         (default: None)
-  -ab ALL_ALBUMS, --all-albums ALL_ALBUMS
+  -aa ALL_ALBUMS, --all-albums ALL_ALBUMS
                         load all tracks from artist URL into <artist_name>.txt
+                        or if `--write-to=<path/to/file.txt>` has been passed
                         (default: None)
   -u USERNAME, --username USERNAME
                         load tracks from user's playlist into
-                        <playlist_name>.txt (default: None)
+                        <playlist_name>.txt or if `--write-
+                        to=<path/to/file.txt>` has been passed (default: None)
   --write-m3u           generate an .m3u playlist file with youtube links
                         given a text file containing tracks (default: False)
   -m, --manual          choose the track to download manually from a list of
                         matching tracks (default: False)
   -nm, --no-metadata    do not embed metadata in tracks (default: False)
-  -nf, --no-fallback-metadata
-                        do not use YouTube as fallback for metadata if track
-                        not found on Spotify (default: False)
-  -a, --avconv          use avconv for conversion (otherwise defaults to
-                        ffmpeg) (default: False)
-  -f FOLDER, --folder FOLDER
-                        path to folder where downloaded tracks will be stored
-                        in (default: /home/user/Music)
-  --overwrite {prompt,skip,force}
+  -ne, --no-encode      do not encode media using FFmpeg (default: False)
+  --overwrite {prompt,force,skip}
                         change the overwrite policy (default: prompt)
-  -i {.webm,.m4a}, --input-ext {.webm,.m4a}
-                        preferred input format .m4a or .webm (Opus) (default:
-                        .m4a)
-  -o OUTPUT_EXT, --output-ext OUTPUT_EXT
-                        preferred output format .mp3, .m4a (AAC), .flac, etc.
-                        (default: .mp3)
+  -q {worst,best}, --quality {worst,best}
+                        preferred audio quality (default: best)
+  -i {m4a,automatic,opus}, --input-ext {m4a,automatic,opus}
+                        preferred input format (default: automatic)
+  -o {m4a,mp3,flac}, --output-ext {m4a,mp3,flac}
+                        preferred output format (default: mp3)
   --write-to WRITE_TO   write tracks from Spotify playlist, album, etc. to
                         this file (default: None)
-  -ff FILE_FORMAT, --file-format FILE_FORMAT
-                        file format to save the downloaded track with, each
-                        tag is surrounded by curly braces. Possible formats:
-                        ['track_name', 'artist', 'album', 'album_artist',
-                        'genre', 'disc_number', 'duration', 'year',
-                        'original_date', 'track_number', 'total_tracks',
-                        'isrc'] (default: {artist} - {track_name})
+  -f OUTPUT_FILE, --output-file OUTPUT_FILE
+                        path where to write the downloaded track to, special
+                        tags are to be surrounded by curly braces. Possible
+                        tags: (default: {artist} - {track-name}.{output-ext})
   --trim-silence        remove silence from the start of the audio (default:
                         False)
   -sf SEARCH_FORMAT, --search-format SEARCH_FORMAT
-                        search format to search for on YouTube, each tag is
-                        surrounded by curly braces. Possible formats:
-                        ['track_name', 'artist', 'album', 'album_artist',
-                        'genre', 'disc_number', 'duration', 'year',
-                        'original_date', 'track_number', 'total_tracks',
-                        'isrc'] (default: {artist} - {track_name} lyrics)
-  -dm, --download-only-metadata
-                        download tracks only whose metadata is found (default:
-                        False)
+                        search format to search for on YouTube, special tags
+                        are to be surrounded by curly braces. Possible tags:
+                        (default: {artist} - {track-name} lyrics)
   -d, --dry-run         show only track title and YouTube URL, and then skip
                         to the next track (if any) (default: False)
-  -mo, --music-videos-only
-                        search only for music videos on Youtube (works only
-                        when YouTube API key is set (default: False)
-  -ns, --no-spaces      replace spaces with underscores in file names
-                        (default: False)
-  -ll {INFO,WARNING,ERROR,DEBUG}, --log-level {INFO,WARNING,ERROR,DEBUG}
-                        set log verbosity (default: INFO)
-  -sk SKIP, --skip SKIP
+  -ns, --no-spaces      replace spaces in metadata values with underscores
+                        when generating filenames (default: False)
+  -sk SKIP_FILE, --skip-file SKIP_FILE
                         path to file containing tracks to skip (default: None)
-  -w WRITE_SUCCESSFUL, --write-successful WRITE_SUCCESSFUL
+  -w WRITE_SUCCESSFUL_FILE, --write-successful-file WRITE_SUCCESSFUL_FILE
                         path to file to write successful tracks to (default:
                         None)
+  -ll {INFO,WARNING,ERROR,DEBUG}, --log-level {INFO,WARNING,ERROR,DEBUG}
+                        set log verbosity (default: INFO)
   -c CONFIG, --config CONFIG
-                        path to custom config.yml file (default: None)
+                        path to custom config.yml file (default:
+                        /home/ritiek/.config/spotdl/config.yml)
+  --remove-config       remove previously saved config (default: False)
   -V, --version         show program's version number and exit
-  -k, --keep            keep track id as name from track url (default: False)
 ```
