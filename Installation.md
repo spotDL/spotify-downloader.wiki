@@ -55,8 +55,8 @@ We also provide the latest docker image on [DockerHub](https://hub.docker.com/r/
 
 - The container will download music and write tracks in your current working directory.
 
-Changing directory where the tracks get downloaded with `-f` argument will NOT work with
-docker containers.
+Changing the root directory where the tracks get downloaded to any different than the current
+directory tree with `-f` argument will NOT work with Docker containers.
 
 **Example - Downloading a Playlist**
 
