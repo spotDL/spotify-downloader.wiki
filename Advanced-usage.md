@@ -52,10 +52,10 @@ spotify-downloader:
 ## Set custom YouTube search query
 
 If you're not matching with correct tracks on YouTube, you can tweak the search
-query (`search-format`) in `config.yml` according to your needs. Currently the
-default search query is set to `'{artist} - {track-name} lyrics'`. You can specify
-other special tag attributes in curly braces too. The following tag attributes are
-supported:
+query (`search-format`) in `config.yml` or on the command-line according to your needs.
+Currently the default search query is set to `'{artist} - {track-name} lyrics'`. You
+can specify other special tag attributes in curly braces too. The following tag attributes
+are supported:
 
 * `track-name`
 * `artist`
@@ -72,15 +72,28 @@ supported:
 * `track-id`
 * `output-ext`
 
+For example:
+```
+$ spotdl -s https://open.spotify.com/track/4wX3QCU2hWtuPiv8GSakrz -sf "{artist} - {track-name} nightcore"
+```
+This will attempt to download the Nightcore version of the track.
+
 ## Set custom filenames
 
-You can also set custom filenames for downloaded tracks in your `config.yml` or with `-f` option under
-`output-file` key. By default, downloaded tracks are renamed to `'{artist} - {track-name}.{output-ext}'`.
+You can also set custom filenames for downloaded tracks in your `config.yml` under `output-file` key
+or with `-f` option . By default, downloaded tracks are renamed to `'{artist} - {track-name}.{output-ext}'`.
 You can also create sub-directories with this option. Such as setting the `output-file` key to
 `'{artist}/{track-name}.{output-ext}'` will create a directory with the artist's name and download the matched
 track to this directory.
 
 This option supports same tag attributes as in [setting custom YouTube search queries](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage#set-custom-youtube-search-query).
+
+For example:
+```
+$ spotdl -s https://open.spotify.com/track/4wX3QCU2hWtuPiv8GSakrz -f "{artist}/{album}/{track-name}.{output-ext}"
+```
+This will create a directory with the artist's name and another sub-directory inside with the
+album name and download the track here.
 
 ## Using pipes
 
