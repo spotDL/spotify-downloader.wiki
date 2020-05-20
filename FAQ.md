@@ -13,7 +13,7 @@ If you do not specify a file naming scheme, a warning will be produced and the p
 will use the default naming scheme, which means the above command would automatically
 expand to:
 ```
-$ spotdl -s "ncs - spectre" -f "/home/user/Happy-Music/{artist} - {track-name}.{output_ext}"
+$ spotdl -s "ncs - spectre" -f "/home/user/Happy-Music/{artist} - {track-name}.{output-ext}"
 ```
 
 ## Where is my `config.yml`?
