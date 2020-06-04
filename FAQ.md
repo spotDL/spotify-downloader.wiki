@@ -77,7 +77,7 @@ $ pip3 install youtube-dl -U
 In case this still doesn't fix it for you and the above linked issues are not of any help either,
 feel free to open a new issue. It would be a good idea to bring this problem to light in the community.
 
-## I get this error: ```ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed```?
+## I get this error: `ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed`?
 
 If you're on OS X, see https://stackoverflow.com/questions/42098126/mac-osx-python-ssl-sslerror-ssl-certificate-verify-failed-certificate-verify.
 
@@ -97,3 +97,12 @@ For related OS X issues, see
 
 If you're on a Linux based distro, check out
 [#480](https://github.com/ritiek/spotify-downloader/issues/480#issuecomment-495092616) for possible solutions.
+
+## The downloads used to work but now I get `HTTP Error 429: Too Many Requests`?
+
+You probably have been downloading too may tracks (~1k) per day. This error should
+automatically go away after waiting for a while (some hours or even a day). See
+[#560](https://github.com/ritiek/spotify-downloader/issues/560) for more information.
+If you want to keep downloading more without the wait, consider setting up/switching
+to a different proxy/VPN or anything that does not send your old IP address to YouTube.
+Rebooting your modem or restarting mobile data services sometimes helps too.
