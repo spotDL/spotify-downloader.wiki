@@ -142,6 +142,22 @@ downloaded tracks to the filename passed.
 For more info; see the relevant issue
 [#296](https://github.com/ritiek/spotify-downloader/issues/296) and PR [#386](https://github.com/ritiek/spotify-downloader/pull/386).
 
+## Apply metadata from a different track
+
+You can download one track and apply metadata to this track from another track.
+`-s` accepts another track which can be used as a metadata source.
+This metadata source track needs to be separated using "::" from the
+track to be downloaded.
+
+For example:
+```
+$ spotdl -s "nightcore janji heroes::janji heroes"
+```
+This will download the nightcore version of the track but the original
+track would be used for metadata. Similarly, one may also pass Spotify
+URIs or YouTube URLs (instead of search queries) in either of these two
+tracks.
+
 ## Use a proxy server
 
 To use a proxy server you can set the `http_proxy` and `https_proxy` environment variables, for example:
