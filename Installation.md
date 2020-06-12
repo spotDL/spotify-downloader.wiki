@@ -41,7 +41,7 @@ Extract it and then place all the .exe files in a directory included in your PAT
 
 **NOTE:** In case placing `ffmpeg.exe` in `System32` directory doesn't work, then you need to
 manually add the FFmpeg directory to PATH. See this on how to do that:
-https://docs.alfresco.com/4.2/tasks/fot-addpath.html.
+https://docs.alfresco.com/4.2/tasks/fot-addpath.html or https://www.youtube.com/watch?v=qjtmgCb8NcE.
 
 ## Docker Image
 [![Docker automated build](https://img.shields.io/docker/automated/jrottenberg/ffmpeg.svg)](https://hub.docker.com/r/ritiek/spotify-downloader)
