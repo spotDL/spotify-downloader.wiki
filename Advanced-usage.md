@@ -1,3 +1,9 @@
+**DEPRECATED: The documentation has moved to https://spotdl.readthedocs.io/en/latest/home.html**
+
+**This wiki is now kept for legacy reasons.**
+
+----------
+
 ## Config file
 
 At first run, this tool will generate a `config.yml` and mention the location

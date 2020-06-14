@@ -1,3 +1,9 @@
+**DEPRECATED: The documentation has moved to https://spotdl.readthedocs.io/en/latest/home.html**
+
+**This wiki is now kept for legacy reasons.**
+
+----------
+
 ## Download by Name
 
 For example

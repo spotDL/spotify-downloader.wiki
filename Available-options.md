@@ -1,3 +1,9 @@
+**DEPRECATED: The documentation has moved to https://spotdl.readthedocs.io/en/latest/home.html**
+
+**This wiki is now kept for legacy reasons.**
+
+----------
+
 This page contains a complete list of all available options with description.
 For advanced usage of the program check out the
 [Advanced usage](https://github.com/ritiek/spotify-downloader/wiki/Advanced-usage)
